@@ -1,25 +1,54 @@
-# Tecno Civismo
+<p align="center">
+  <img src="static/capa-readme.svg" alt="Tecno Civismo — A cidade é de quem nela vive. Dados públicos, fatos com fonte e tecnologia simples." width="100%">
+</p>
 
-Site institucional do projeto cidadão independente Tecno Civismo.
+<p align="center">
+  <a href="https://tecnocivismo.pages.dev/">
+    <img src="https://img.shields.io/website?url=https%3A%2F%2Ftecnocivismo.pages.dev%2F&label=site&style=flat-square&logo=cloudflarepages" alt="Site publicado no Cloudflare Pages">
+  </a>
+  <a href="https://github.com/tecnocivismo/tecnocivismo/commits/main">
+    <img src="https://img.shields.io/github/last-commit/tecnocivismo/tecnocivismo?style=flat-square&label=feito%20com%20cuidado" alt="Último commit">
+  </a>
+</p>
 
-## Pré-visualização local
+---
 
-O site é estático e não requer dependências:
+## A cidade mais visível
 
-```sh
-python3 -m http.server 8000
-```
+Reunimos dados públicos, fontes e tecnologia simples para que qualquer pessoa possa
+acompanhar o que acontece em Pinheiro. Não substituímos o poder público: ajudamos a
+entender, documentar e cobrar com transparência.
 
-Abra `http://localhost:8000`. Os projetos relacionados estão em [`tecnocivismo/leis-pinheiro`](https://github.com/tecnocivismo/leis-pinheiro) e [`tecnocivismo/pinheiro-ma`](https://github.com/tecnocivismo/pinheiro-ma).
+## Projetos
 
-## Publicação
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="static/brand-entende-lei.svg" alt="" width="52"><br>
+      <strong>Entende Lei</strong><br>
+      Leis, proposições, sessões e votações da Câmara, com fontes e contexto.<br><br>
+      <a href="https://leis.sivaldodavi.com.br/">Abrir o projeto</a> ·
+      <a href="https://github.com/tecnocivismo/leis-pinheiro">Ver o código</a>
+    </td>
+    <td align="center" width="50%">
+      <img src="static/brand-mapa-pinheiro.svg" alt="" width="52"><br>
+      <strong>Mapa Cidadão</strong><br>
+      Registros públicos de problemas urbanos, ofícios enviados e respostas.<br><br>
+      <a href="https://mapa-cidadao.sivaldodavi.com.br/">Abrir o projeto</a> ·
+      <a href="https://github.com/tecnocivismo/pinheiro-ma">Ver o código</a>
+    </td>
+  </tr>
+</table>
 
-O site é publicado no Cloudflare Pages, no projeto `tecnocivismo`. Para preparar os
-arquivos e publicar uma nova versão:
+## O que nos guia
 
-```sh
-sh build.sh
-wrangler pages deploy public --project-name=tecnocivismo
-```
+**Dados públicos são um direito.** Fatos vêm com fonte. Todos os lados têm espaço.
+Tecnologia deve aproximar as pessoas da vida pública — sem complicar e sem esconder
+como as coisas funcionam.
 
-O endereço padrão é https://tecnocivismo.pages.dev.
+---
+
+<p align="center">
+  <a href="https://tecnocivismo.pages.dev/">Conheça o Tecno Civismo</a> ·
+  <a href="docs/publicacao.md">Prévia e publicação</a>
+</p>
