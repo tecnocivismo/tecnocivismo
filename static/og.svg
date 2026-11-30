@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#1C1C1A"/>
+  <rect x="2" y="2" width="1196" height="626" fill="none" stroke="#3A3A36" stroke-width="4"/>
+  <rect x="4" y="4" width="12" height="622" fill="#A4A194"/>
+  <path d="M820 64v502" stroke="#3A3A36" stroke-width="2"/>
+  <rect x="72" y="82" width="52" height="5" fill="#A4A194"/>
+  <text x="72" y="132" fill="#A4A194" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="3">TECNO CIVISMO · PINHEIRO, MA</text>
+  <text x="72" y="250" fill="#EAE6DF" font-family="Inter, Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="-2">A cidade é de</text>
+  <text x="72" y="330" fill="#EAE6DF" font-family="Inter, Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="-2">quem nela vive.</text>
+  <text x="72" y="408" fill="#A4A194" font-family="Inter, Arial, sans-serif" font-size="25">Dados públicos. Fatos com fonte.</text>
+  <text x="72" y="446" fill="#A4A194" font-family="Inter, Arial, sans-serif" font-size="25">Tecnologia simples para acompanhar a cidade.</text>
+  <g transform="translate(910 180)">
+    <path fill="#EAE6DF" d="M0 0h44v44H0zM52 0h44v44H52zM0 52h44v44H0zM104 52h44v44h-44zM0 104h44v44H0zM104 104h44v44h-44z"/>
+    <path fill="#505650" d="M104 0h44v44h-44zM52 104h44v44H52z"/>
+    <path fill="#A4A194" d="M52 52h44v44H52z"/>
+  </g>
+  <path d="M72 526h1056" stroke="#3A3A36" stroke-width="2"/>
+  <text x="72" y="570" fill="#A4A194" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2">TECNO CIVISMO</text>
+  <text x="1128" y="570" text-anchor="end" fill="#A4A194" font-family="Inter, Arial, sans-serif" font-size="18">tecnocivismo.pages.dev</text>
+</svg>
