@@ -27,14 +27,14 @@ entender, documentar e cobrar com transparência.
       <img src="static/brand-entende-lei.svg" alt="" width="52"><br>
       <strong>Entende Lei</strong><br>
       Leis, proposições, sessões e votações da Câmara, com fontes e contexto.<br><br>
-      <a href="https://leis.sivaldodavi.com.br/">Abrir o projeto</a> ·
+      <a href="https://leis-pinheiro-ema.pages.dev/">Abrir o projeto</a> ·
       <a href="https://github.com/tecnocivismo/leis-pinheiro">Ver o código</a>
     </td>
     <td align="center" width="50%">
       <img src="static/brand-mapa-pinheiro.svg" alt="" width="52"><br>
       <strong>Mapa Cidadão</strong><br>
       Registros públicos de problemas urbanos, ofícios enviados e respostas.<br><br>
-      <a href="https://mapa-cidadao.sivaldodavi.com.br/">Abrir o projeto</a> ·
+      <a href="https://pinheiro-ma.pages.dev/">Abrir o projeto</a> ·
       <a href="https://github.com/tecnocivismo/pinheiro-ma">Ver o código</a>
     </td>
   </tr>
