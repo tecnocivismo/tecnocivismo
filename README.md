@@ -50,5 +50,6 @@ como as coisas funcionam.
 
 <p align="center">
   <a href="https://tecnocivismo.pages.dev/">Conheça o Tecno Civismo</a> ·
-  <a href="docs/publicacao.md">Prévia e publicação</a>
+  <a href="docs/publicacao.md">Prévia e publicação</a> ·
+  <a href="docs/fluxo-de-relatos.md">Como os relatos chegam ao Mapa Cidadão</a>
 </p>
