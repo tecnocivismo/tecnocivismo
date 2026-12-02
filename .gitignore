@@ -1,2 +1,30 @@
-/public/
-/.wrangler/
+# Build output
+public/
+resources/
+.hugo_build.lock
+
+# Dependencies
+node_modules/
+
+# Cloudflare
+.wrangler/
+
+# Python
+__pycache__/
+*.pyc
+
+# Env / secrets
+.env
+.env.*
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# Local backups
+*.pre-texto
+
+# Mockups / scratch
+mockup.html
