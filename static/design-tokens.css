@@ -1,0 +1,38 @@
+/* Design tokens compartilhados — Tecno Civismo
+   Fonte única de verdade para cores, fontes e espaçamentos.
+   Copie este arquivo para static/ de cada projeto (ou referencie via URL absoluta)
+   até que o CSS seja refatorado para usar as variáveis. */
+
+:root {
+  /* Neutros */
+  --tc-ink: #1C1C1A;
+  --tc-paper: #FFFFFF;
+  --tc-bg: #F4F1EA;
+  --tc-muted: #A4A194;
+  --tc-border: #D8D3C7;
+
+  /* Acentos */
+  --tc-accent: #A4A194;
+  --tc-accent-dark: #505650;
+  --tc-accent-light: #ACA194;
+
+  /* Semântica (votações) */
+  --tc-favor: #505650;
+  --tc-contra: #ACA194;
+  --tc-abst: #A4A194;
+
+  /* Tipografia */
+  --tc-font-ui: Inter, system-ui, sans-serif;
+  --tc-font-doc: Merriweather, Georgia, serif;
+
+  /* Espaçamento base */
+  --tc-space-sm: 8px;
+  --tc-space-md: 16px;
+  --tc-space-lg: 24px;
+  --tc-space-xl: 40px;
+
+  /* Raios */
+  --tc-radius-sm: 4px;
+  --tc-radius-md: 6px;
+  --tc-radius-lg: 12px;
+}
