@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" role="img" aria-labelledby="titulo descricao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" role="img" aria-labelledby="titulo descricao">
   <title id="titulo">Fluxo de relatos até o Mapa Cidadão</title>
-  <desc id="descricao">Google Forms grava respostas na planilha. O Apps Script encaminha dados ao Worker protegido, que guarda respostas e anexos em áreas privadas e publica somente os campos aprovados no banco consultado pelo site.</desc>
+  <desc id="descricao">As respostas e os anexos ficam no Google. Uma aprovação na planilha envia somente campos públicos pelo Worker ao banco do Mapa. O bucket R2 do Mapa permanece separado.</desc>
   <defs>
     <marker id="seta" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
       <path d="M0 0L10 5L0 10Z" fill="#58635b"/>
@@ -16,72 +16,62 @@
       .linha-segura { stroke: #486b57; stroke-width: 3; fill: none; marker-end: url(#seta); }
     </style>
   </defs>
-  <rect width="1200" height="780" rx="24" fill="#f7f7f1"/>
+  <rect width="1200" height="660" rx="24" fill="#f7f7f1"/>
   <text x="48" y="58" class="titulo">Do relato à publicação</text>
-  <text x="48" y="88" class="subtitulo">A aprovação na planilha publica os campos revisados; respostas e arquivos continuam privados.</text>
+  <text x="48" y="88" class="subtitulo">Só a aprovação envia os campos públicos; respostas e anexos ficam no Google.</text>
 
-  <rect x="38" y="124" width="1124" height="180" rx="18" fill="#fff" stroke="#dedfd6"/>
+  <rect x="38" y="124" width="1124" height="250" rx="18" fill="#fff" stroke="#dedfd6"/>
   <text x="62" y="153" class="rotulo">ENTRADA E REVISÃO</text>
 
-  <rect x="64" y="174" width="210" height="96" rx="14" fill="#eaf1e9" stroke="#b8cbb8"/>
-  <text x="84" y="207" class="caixa-titulo">Google Forms</text>
-  <text x="84" y="233" class="caixa-texto">A pessoa envia o relato</text>
+  <rect x="64" y="184" width="205" height="102" rx="14" fill="#eaf1e9" stroke="#b8cbb8"/>
+  <text x="84" y="216" class="caixa-titulo">Google Forms</text>
+  <text x="84" y="242" class="caixa-texto">Resposta e arquivos</text>
+  <text x="84" y="263" class="caixa-texto">salvos pelo Google</text>
 
-  <path d="M278 222H350" class="linha"/>
-  <text x="287" y="207" class="rotulo">salva resposta</text>
+  <path d="M273 235H331" class="linha"/>
+  <text x="278" y="217" class="rotulo">grava</text>
 
-  <rect x="358" y="174" width="238" height="96" rx="14" fill="#eaf1e9" stroke="#b8cbb8"/>
-  <text x="378" y="207" class="caixa-titulo">Planilha Google</text>
-  <text x="378" y="233" class="caixa-texto">Respostas + Casos manuais</text>
-  <text x="378" y="253" class="caixa-texto">Aprovar inicia a publicação</text>
+  <rect x="339" y="184" width="235" height="102" rx="14" fill="#eaf1e9" stroke="#b8cbb8"/>
+  <text x="359" y="216" class="caixa-titulo">Planilha + Drive</text>
+  <text x="359" y="242" class="caixa-texto">Respostas originais</text>
+  <text x="359" y="263" class="caixa-texto">e anexos permanecem aqui</text>
 
-  <path d="M600 222H668" class="linha"/>
-  <text x="603" y="207" class="rotulo">gatilhos</text>
+  <path d="M578 235H635" class="linha"/>
+  <text x="580" y="217" class="rotulo">revisão</text>
 
-  <rect x="676" y="174" width="210" height="96" rx="14" fill="#eef0f7" stroke="#c6cbe0"/>
-  <text x="696" y="207" class="caixa-titulo">Apps Script</text>
-  <text x="696" y="233" class="caixa-texto">Envia relato ou decisão</text>
-  <text x="696" y="253" class="caixa-texto">Não envia contato ao site</text>
+  <rect x="643" y="184" width="218" height="102" rx="14" fill="#eef0f7" stroke="#c6cbe0"/>
+  <text x="663" y="216" class="caixa-titulo">Apps Script</text>
+  <text x="663" y="242" class="caixa-texto">Prepara a linha</text>
+  <text x="663" y="263" class="caixa-texto">não envia ao receber</text>
 
-  <path d="M890 222H958" class="linha-segura"/>
-  <text x="891" y="207" class="rotulo">token privado</text>
+  <path d="M865 235H922" class="linha-segura"/>
+  <text x="866" y="217" class="rotulo">só aprovada</text>
 
-  <rect x="966" y="174" width="170" height="96" rx="14" fill="#e9f0e9" stroke="#b8cbb8"/>
-  <text x="986" y="207" class="caixa-titulo">Worker</text>
-  <text x="986" y="233" class="caixa-texto">Valida e encaminha</text>
-  <text x="986" y="253" class="caixa-texto">operações autorizadas</text>
+  <rect x="930" y="184" width="206" height="102" rx="14" fill="#e9f0e9" stroke="#b8cbb8"/>
+  <text x="950" y="216" class="caixa-titulo">Worker</text>
+  <text x="950" y="242" class="caixa-texto">Recebe os campos</text>
+  <text x="950" y="263" class="caixa-texto">públicos com token</text>
 
-  <rect x="38" y="338" width="1124" height="392" rx="18" fill="#fff" stroke="#dedfd6"/>
-  <text x="62" y="369" class="rotulo">ARMAZENAMENTO E SITE</text>
+  <rect x="38" y="404" width="1124" height="218" rx="18" fill="#fff" stroke="#dedfd6"/>
+  <text x="62" y="435" class="rotulo">PUBLICAÇÃO E RECURSOS PRESERVADOS</text>
 
-  <path d="M1010 274V408H250V438" class="linha"/>
-  <text x="385" y="399" class="rotulo">resposta original e anexos (privados)</text>
+  <path d="M1033 286V472H260V496" class="linha-segura"/>
+  <text x="420" y="464" class="rotulo">somente campos aprovados</text>
 
-  <rect x="74" y="446" width="350" height="126" rx="14" fill="#f1f3ed" stroke="#cbd1c4"/>
-  <text x="96" y="480" class="caixa-titulo">Área privada</text>
-  <text x="96" y="508" class="caixa-texto">D1: resposta completa e estado da revisão</text>
-  <text x="96" y="532" class="caixa-texto">R2: fotos e documentos enviados</text>
-  <text x="96" y="556" class="caixa-texto">Nada daqui aparece diretamente no site</text>
+  <rect x="74" y="504" width="354" height="86" rx="14" fill="#f3f0e5" stroke="#d7ccaa"/>
+  <text x="96" y="537" class="caixa-titulo">D1 pinheiro-dados</text>
+  <text x="96" y="563" class="caixa-texto">Casos públicos do Mapa; sem respostas completas</text>
 
-  <path d="M1050 274V446" class="linha-segura"/>
-  <text x="1060" y="355" class="rotulo">só após aprovar</text>
+  <path d="M432 547H520" class="linha"/>
+  <text x="442" y="530" class="rotulo">consulta</text>
 
-  <rect x="504" y="446" width="300" height="126" rx="14" fill="#f3f0e5" stroke="#d7ccaa"/>
-  <text x="526" y="480" class="caixa-titulo">D1 público do Mapa</text>
-  <text x="526" y="508" class="caixa-texto">Guarda apenas campos revisados</text>
-  <text x="526" y="532" class="caixa-texto">Código MC-0001; evita duplicações</text>
-  <text x="526" y="556" class="caixa-texto">Reprovar depois oculta, não apaga</text>
+  <rect x="528" y="504" width="270" height="86" rx="14" fill="#eaf1e9" stroke="#b8cbb8"/>
+  <text x="550" y="537" class="caixa-titulo">Mapa Cidadão</text>
+  <text x="550" y="563" class="caixa-texto">Pages consulta os casos publicados</text>
 
-  <path d="M808 509H878" class="linha"/>
-  <text x="814" y="491" class="rotulo">consulta pública</text>
+  <rect x="832" y="504" width="298" height="86" rx="14" fill="#f1f3ed" stroke="#cbd1c4"/>
+  <text x="854" y="537" class="caixa-titulo">R2 mapa-cidadao</text>
+  <text x="854" y="563" class="caixa-texto">Permanece para arquivos do Mapa</text>
 
-  <rect x="886" y="446" width="244" height="126" rx="14" fill="#eaf1e9" stroke="#b8cbb8"/>
-  <text x="908" y="480" class="caixa-titulo">Mapa Cidadão</text>
-  <text x="908" y="508" class="caixa-texto">Páginas no Cloudflare Pages</text>
-  <text x="908" y="532" class="caixa-texto">Funções consultam casos publicados</text>
-  <text x="908" y="556" class="caixa-texto">Sem deploy para cada relato</text>
-
-  <rect x="74" y="610" width="1056" height="72" rx="14" fill="#f7f7f1" stroke="#dedfd6"/>
-  <text x="96" y="640" class="caixa-texto">Privado: respostas originais, contato autorizado e anexos.</text>
-  <text x="96" y="663" class="caixa-texto">Público: somente os campos revisados e aprovados. Fotos e documentos continuam privados nesta versão.</text>
+  <text x="74" y="610" class="caixa-texto">Novos anexos do formulário ficam no Drive; não são copiados ao R2 nem publicados automaticamente.</text>
 </svg>
