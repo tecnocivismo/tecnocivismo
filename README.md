@@ -38,6 +38,32 @@ entender, documentar e cobrar com transparência.
       <a href="https://github.com/tecnocivismo/pinheiro-ma">Ver o código</a>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="static/brand-entende-contas.svg" alt="" width="52"><br>
+      <strong>Entende-Contas</strong><br>
+      Orçamento, receitas, despesas e transferências do município, em linguagem simples.<br><br>
+      <a href="https://pinheiro-contas.tecnocivismo.com.br/">Abrir o projeto</a> ·
+      <a href="https://github.com/tecnocivismo/entende-contas">Ver o código</a>
+    </td>
+    <td align="center" width="50%">
+      <img src="static/brand-retrato-cidadao.svg" alt="" width="52"><br>
+      <strong>Retrato Cidadão</strong><br>
+      Saúde, educação, saneamento e segurança — índices públicos do município.<br><br>
+      <a href="https://retrato-cidadao.tecnocivismo.com.br/">Abrir o projeto</a> ·
+      <a href="https://github.com/tecnocivismo/retrato-cidadao">Ver o código</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="static/brand-igrejas.svg" alt="" width="52"><br>
+      <strong>Igrejas de Pinheiro</strong><br>
+      Acervo aberto das igrejas evangélicas de Pinheiro.<br><br>
+      <a href="https://pinheiro-igrejas.tecnocivismo.com.br/">Abrir o projeto</a> ·
+      <a href="https://github.com/tecnocivismo/igrejas-pinheiro">Ver o código</a>
+    </td>
+    <td align="center" width="50%"></td>
+  </tr>
 </table>
 
 ## O que nos guia
