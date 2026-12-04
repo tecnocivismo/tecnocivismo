@@ -27,7 +27,7 @@ entender, documentar e cobrar com transparência.
       <img src="static/brand-entende-lei.svg" alt="" width="52"><br>
       <strong>Entende Lei</strong><br>
       Leis, proposições, sessões e votações da Câmara, com fontes e contexto.<br><br>
-      <a href="https://leis-pinheiro-ema.pages.dev/">Abrir o projeto</a> ·
+      <a href="https://leis.tecnocivismo.com.br/">Abrir o projeto</a> ·
       <a href="https://github.com/tecnocivismo/leis-pinheiro">Ver o código</a>
     </td>
     <td align="center" width="50%">
@@ -43,7 +43,7 @@ entender, documentar e cobrar com transparência.
       <img src="static/brand-entende-contas.svg" alt="" width="52"><br>
       <strong>Entende-Contas</strong><br>
       Orçamento, receitas, despesas e transferências do município, em linguagem simples.<br><br>
-      <a href="https://pinheiro-contas.tecnocivismo.com.br/">Abrir o projeto</a> ·
+      <a href="https://contas.tecnocivismo.com.br/">Abrir o projeto</a> ·
       <a href="https://github.com/tecnocivismo/entende-contas">Ver o código</a>
     </td>
     <td align="center" width="50%">
@@ -59,7 +59,7 @@ entender, documentar e cobrar com transparência.
       <img src="static/brand-igrejas.svg" alt="" width="52"><br>
       <strong>Igrejas de Pinheiro</strong><br>
       Acervo aberto das igrejas evangélicas de Pinheiro.<br><br>
-      <a href="https://pinheiro-igrejas.tecnocivismo.com.br/">Abrir o projeto</a> ·
+      <a href="https://igrejas.tecnocivismo.com.br/">Abrir o projeto</a> ·
       <a href="https://github.com/tecnocivismo/igrejas-pinheiro">Ver o código</a>
     </td>
     <td align="center" width="50%"></td>
