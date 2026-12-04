@@ -1,6 +1,5 @@
 #!/bin/sh
 set -eu
-
-mkdir -p public/static
-cp index.html styles.css favicon.svg public/
-cp -R static/. public/static/
+mkdir -p public
+cp index.html public/
+cp -r static public/
