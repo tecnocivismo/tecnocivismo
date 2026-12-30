@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tecnocivismo.com.br/sitemap.xml

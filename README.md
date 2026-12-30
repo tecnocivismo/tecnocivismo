@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://tecnocivismo.pages.dev/">
-    <img src="https://img.shields.io/website?url=https%3A%2F%2Ftecnocivismo.pages.dev%2F&label=site&style=flat-square&logo=cloudflarepages" alt="Site publicado no Cloudflare Pages">
+  <a href="https://tecnocivismo.com.br/">
+    <img src="https://img.shields.io/website?url=https%3A%2F%2Ftecnocivismo.com.br%2F&label=site&style=flat-square&logo=cloudflarepages" alt="Site publicado no Cloudflare Pages">
   </a>
   <a href="https://github.com/tecnocivismo/tecnocivismo/commits/main">
     <img src="https://img.shields.io/github/last-commit/tecnocivismo/tecnocivismo?style=flat-square&label=feito%20com%20cuidado" alt="Último commit">
@@ -28,14 +28,14 @@ entender, documentar e cobrar com transparência.
       <strong>Entende Lei</strong><br>
       Leis, proposições, sessões e votações da Câmara, com fontes e contexto.<br><br>
       <a href="https://leis.tecnocivismo.com.br/">Abrir o projeto</a> ·
-      <a href="https://github.com/tecnocivismo/leis-pinheiro">Ver o código</a>
+      <a href="https://github.com/tecnocivismo/entende-leis">Ver o código</a>
     </td>
     <td align="center" width="50%">
       <img src="static/brand-mapa-pinheiro.svg" alt="" width="52"><br>
       <strong>Mapa Cidadão</strong><br>
       Registros públicos de problemas urbanos, ofícios enviados e respostas.<br><br>
-      <a href="https://pinheiro-ma.pages.dev/">Abrir o projeto</a> ·
-      <a href="https://github.com/tecnocivismo/pinheiro-ma">Ver o código</a>
+      <a href="https://mapa-cidadao.tecnocivismo.com.br/">Abrir o projeto</a> ·
+      <a href="https://github.com/tecnocivismo/mapa-cidadao">Ver o código</a>
     </td>
   </tr>
   <tr>
@@ -75,7 +75,7 @@ como as coisas funcionam.
 ---
 
 <p align="center">
-  <a href="https://tecnocivismo.pages.dev/">Conheça o Tecno Civismo</a> ·
+  <a href="https://tecnocivismo.com.br/">Conheça o Tecno Civismo</a> ·
   <a href="docs/publicacao.md">Prévia e publicação</a> ·
   <a href="docs/fluxo-de-relatos.md">Como os relatos chegam ao Mapa Cidadão</a>
 </p>

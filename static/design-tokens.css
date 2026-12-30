@@ -1,38 +1,32 @@
-/* Design tokens compartilhados — Tecno Civismo
-   Fonte única de verdade para cores, fontes e espaçamentos.
-   Copie este arquivo para static/ de cada projeto (ou referencie via URL absoluta)
-   até que o CSS seja refatorado para usar as variáveis. */
-
+/*
+  Contrato mínimo de interface do Tecno Civismo.
+  Estes valores são o tema escuro do Portal, não uma paleta obrigatória.
+  Cada produto pode sobrescrever os papéis semânticos no próprio CSS.
+  Copie/versione este arquivo localmente; não dependa de um host compartilhado.
+*/
 :root {
-  /* Neutros */
-  --tc-ink: #1C1C1A;
-  --tc-paper: #FFFFFF;
-  --tc-bg: #F4F1EA;
-  --tc-muted: #A4A194;
-  --tc-border: #D8D3C7;
+  /* Papéis de cor — tema atual do Portal */
+  --tc-color-bg: #1C1C1A;
+  --tc-color-surface: #242422;
+  --tc-color-text: #EAE6DF;
+  --tc-color-text-muted: #A4A194;
+  --tc-color-border: #3A3A36;
+  --tc-color-focus: #EAE6DF;
 
-  /* Acentos */
-  --tc-accent: #A4A194;
-  --tc-accent-dark: #505650;
-  --tc-accent-light: #ACA194;
-
-  /* Semântica (votações) */
-  --tc-favor: #505650;
-  --tc-contra: #ACA194;
-  --tc-abst: #A4A194;
-
-  /* Tipografia */
+  /* Tipografia: produtos podem escolher outra família e documentar a fonte */
   --tc-font-ui: Inter, system-ui, sans-serif;
-  --tc-font-doc: Merriweather, Georgia, serif;
 
-  /* Espaçamento base */
-  --tc-space-sm: 8px;
-  --tc-space-md: 16px;
-  --tc-space-lg: 24px;
-  --tc-space-xl: 40px;
+  /* Escala-base em pixels CSS; layouts fluidos podem usar clamp() */
+  --tc-space-1: 4px;
+  --tc-space-2: 8px;
+  --tc-space-3: 12px;
+  --tc-space-4: 16px;
+  --tc-space-6: 24px;
+  --tc-space-8: 32px;
+  --tc-space-10: 40px;
+  --tc-space-14: 56px;
 
-  /* Raios */
-  --tc-radius-sm: 4px;
-  --tc-radius-md: 6px;
-  --tc-radius-lg: 12px;
+  /* Foco de teclado deve permanecer visível sobre página e superfícies */
+  --tc-focus-width: 2px;
+  --tc-focus-offset: 4px;
 }
