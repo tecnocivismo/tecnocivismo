@@ -99,3 +99,28 @@ test("tokens do Portal mantêm contraste mínimo para texto, texto secundário e
   assert.match(tokens, /--tc-font-ui\s*:\s*[^;]+;/);
   assert.match(tokens, /--tc-space-(?:1|2|3|4|6|8|10)\s*:\s*[^;]+;/);
 });
+
+test("âncoras internas e assets locais da homepage resolvem no build", () => {
+  const html = read("index.html");
+  const ids = new Set([...html.matchAll(/\bid="([^"]+)"/g)].map(([, id]) => id));
+  const base = "https://tecnocivismo.com.br/";
+
+  for (const [, href] of html.matchAll(/\bhref="([^"]+)"/g)) {
+    const url = new URL(href, base);
+    if (url.origin !== new URL(base).origin) continue;
+    if (url.hash && url.pathname === "/") {
+      assert.ok(ids.has(decodeURIComponent(url.hash.slice(1))), `âncora local ausente: ${href}`);
+    }
+    if (url.pathname !== "/") {
+      const file = path.join(publicDir, decodeURIComponent(url.pathname).replace(/^\/+/, ""));
+      assert.ok(fs.existsSync(file), `destino local ausente: ${href}`);
+    }
+  }
+
+  for (const [, src] of html.matchAll(/\bsrc="([^"]+)"/g)) {
+    const url = new URL(src, base);
+    if (url.origin !== new URL(base).origin) continue;
+    const file = path.join(publicDir, decodeURIComponent(url.pathname).replace(/^\/+/, ""));
+    assert.ok(fs.existsSync(file), `asset local ausente: ${src}`);
+  }
+});
