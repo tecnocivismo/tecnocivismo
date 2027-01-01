@@ -23,9 +23,8 @@ O Tecno Civismo é um projeto cristão e cidadão de Pinheiro (MA): dados públi
 | --- | --- | --- |
 | **Entende Pinheiro** | Leis, Câmara, Diário Oficial, orçamento, tributos e problemas do povo, com a fonte em cada página. Site independente: não é órgão oficial. | [pinheiro.tecnocivismo.com.br](https://pinheiro.tecnocivismo.com.br/) |
 | **Igrejas de Pinheiro** | História das igrejas evangélicas de Pinheiro: onde cada igreja fica, de onde veio, o que declara crer e como se organiza, com a fonte. Em documentação. | [igrejas.tecnocivismo.com.br](https://igrejas.tecnocivismo.com.br/) |
-| **Retrato Cidadão** | Indicadores sociais e públicos de Pinheiro (IDHM, IDEB, saúde, saneamento, pobreza, ODS), com a fonte e o período à vista. | [retrato-cidadao.tecnocivismo.com.br](https://retrato-cidadao.tecnocivismo.com.br/) |
 
-Código-fonte: [entende-pinheiro](https://github.com/tecnocivismo/entende-pinheiro), [igrejas-pinheiro](https://github.com/tecnocivismo/igrejas-pinheiro), [retrato-cidadao](https://github.com/tecnocivismo/retrato-cidadao).
+Código-fonte: [entende-pinheiro](https://github.com/tecnocivismo/entende-pinheiro), [igrejas-pinheiro](https://github.com/tecnocivismo/igrejas-pinheiro).
 
 O site de teologia [Westminsteriano](https://westminsteriano.pages.dev) é mantido na mesma conta do GitHub, mas fica fora do portal: é outro projeto, com domínio próprio.
 

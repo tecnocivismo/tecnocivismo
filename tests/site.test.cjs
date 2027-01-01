@@ -65,7 +65,6 @@ test("cada cartão aponta ao site e ao repositório corretos do projeto", () => 
   const expected = [
     { heading: "Entende Pinheiro", site: "https://pinheiro.tecnocivismo.com.br/", repo: "https://github.com/tecnocivismo/entende-pinheiro" },
     { heading: "Igrejas de Pinheiro", site: "https://igrejas.tecnocivismo.com.br/", repo: "https://github.com/tecnocivismo/igrejas-pinheiro" },
-    { heading: "Retrato Cidadão", site: "https://retrato-cidadao.tecnocivismo.com.br/", repo: "https://github.com/tecnocivismo/retrato-cidadao" },
   ];
 
   assert.equal(cards.length, expected.length);
