@@ -25,42 +25,26 @@ entender, documentar e cobrar com transparência.
   <tr>
     <td align="center" width="50%">
       <img src="static/brand-entende-lei.svg" alt="" width="52"><br>
-      <strong>Entende Lei</strong><br>
-      Leis, proposições, sessões e votações da Câmara, com fontes e contexto.<br><br>
-      <a href="https://leis.tecnocivismo.com.br/">Abrir o projeto</a> ·
-      <a href="https://github.com/tecnocivismo/entende-leis">Ver o código</a>
+      <strong>entende-pinheiro</strong><br>
+      Leis, Câmara, Diário Oficial, orçamento, tributos e problemas do povo.<br><br>
+      <a href="https://pinheiro.tecnocivismo.com.br/">Abrir o projeto</a> ·
+      <a href="https://github.com/tecnocivismo/entende-pinheiro">Ver o código</a>
     </td>
-    <td align="center" width="50%">
-      <img src="static/brand-mapa-pinheiro.svg" alt="" width="52"><br>
-      <strong>Mapa Cidadão</strong><br>
-      Registros públicos de problemas urbanos, ofícios enviados e respostas.<br><br>
-      <a href="https://mapa-cidadao.tecnocivismo.com.br/">Abrir o projeto</a> ·
-      <a href="https://github.com/tecnocivismo/mapa-cidadao">Ver o código</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <img src="static/brand-entende-contas.svg" alt="" width="52"><br>
-      <strong>Entende-Contas</strong><br>
-      Orçamento, receitas, despesas e transferências do município, em linguagem simples.<br><br>
-      <a href="https://contas.tecnocivismo.com.br/">Abrir o projeto</a> ·
-      <a href="https://github.com/tecnocivismo/entende-contas">Ver o código</a>
-    </td>
-    <td align="center" width="50%">
-      <img src="static/brand-retrato-cidadao.svg" alt="" width="52"><br>
-      <strong>Retrato Cidadão</strong><br>
-      Saúde, educação, saneamento e segurança — índices públicos do município.<br><br>
-      <a href="https://retrato-cidadao.tecnocivismo.com.br/">Abrir o projeto</a> ·
-      <a href="https://github.com/tecnocivismo/retrato-cidadao">Ver o código</a>
-    </td>
-  </tr>
-  <tr>
     <td align="center" width="50%">
       <img src="static/brand-igrejas.svg" alt="" width="52"><br>
       <strong>Igrejas de Pinheiro</strong><br>
-      Acervo aberto das igrejas evangélicas de Pinheiro.<br><br>
+      História das igrejas evangélicas de Pinheiro, com fonte.<br><br>
       <a href="https://igrejas.tecnocivismo.com.br/">Abrir o projeto</a> ·
       <a href="https://github.com/tecnocivismo/igrejas-pinheiro">Ver o código</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="static/brand-retrato-cidadao.svg" alt="" width="52"><br>
+      <strong>Retrato Cidadão</strong><br>
+      Indicadores sociais e públicos de Pinheiro, com a fonte e o período.<br><br>
+      <a href="https://retrato-cidadao.tecnocivismo.com.br/">Abrir o projeto</a> ·
+      <a href="https://github.com/tecnocivismo/retrato-cidadao">Ver o código</a>
     </td>
     <td align="center" width="50%"></td>
   </tr>

@@ -63,11 +63,9 @@ test("canonical e URL Open Graph usam o domínio primário do Portal", () => {
 test("cada cartão aponta ao site e ao repositório corretos do projeto", () => {
   const cards = projectCards(read("index.html"));
   const expected = [
-    { heading: "Entende lei.", site: "https://leis.tecnocivismo.com.br/", repo: "https://github.com/tecnocivismo/entende-leis" },
-    { heading: "Mapa Cidadão", site: "https://mapa-cidadao.tecnocivismo.com.br/", repo: "https://github.com/tecnocivismo/mapa-cidadao" },
-    { heading: "Entende-Contas", site: "https://contas.tecnocivismo.com.br/", repo: "https://github.com/tecnocivismo/entende-contas" },
-    { heading: "Retrato Cidadão", site: "https://retrato-cidadao.tecnocivismo.com.br/", repo: "https://github.com/tecnocivismo/retrato-cidadao" },
+    { heading: "entende-pinheiro", site: "https://pinheiro.tecnocivismo.com.br/", repo: "https://github.com/tecnocivismo/entende-pinheiro" },
     { heading: "Igrejas de Pinheiro", site: "https://igrejas.tecnocivismo.com.br/", repo: "https://github.com/tecnocivismo/igrejas-pinheiro" },
+    { heading: "Retrato Cidadão", site: "https://retrato-cidadao.tecnocivismo.com.br/", repo: "https://github.com/tecnocivismo/retrato-cidadao" },
   ];
 
   assert.equal(cards.length, expected.length);
