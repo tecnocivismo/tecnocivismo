@@ -63,7 +63,7 @@ test("canonical e URL Open Graph usam o domínio primário do Portal", () => {
 test("cada cartão aponta ao site e ao repositório corretos do projeto", () => {
   const cards = projectCards(read("index.html"));
   const expected = [
-    { heading: "entende-pinheiro", site: "https://pinheiro.tecnocivismo.com.br/", repo: "https://github.com/tecnocivismo/entende-pinheiro" },
+    { heading: "Entende Pinheiro", site: "https://pinheiro.tecnocivismo.com.br/", repo: "https://github.com/tecnocivismo/entende-pinheiro" },
     { heading: "Igrejas de Pinheiro", site: "https://igrejas.tecnocivismo.com.br/", repo: "https://github.com/tecnocivismo/igrejas-pinheiro" },
     { heading: "Retrato Cidadão", site: "https://retrato-cidadao.tecnocivismo.com.br/", repo: "https://github.com/tecnocivismo/retrato-cidadao" },
   ];
